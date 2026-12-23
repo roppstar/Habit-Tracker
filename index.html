@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Habit tracker</title>
+<meta name="theme-color" content="#f3f6f8">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Habits">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="datebar">
+  <button type="button" id="prev" aria-label="Previous day">‹</button>
+  <label id="datelabel">
+    <span id="datetext"></span>
+    <input type="date" id="datepick" aria-label="Choose a day">
+  </label>
+  <button type="button" id="next" aria-label="Next day">›</button>
+</header>
+<p id="install" hidden>Add this to your Home Screen before you start: tap Share, then Add to Home Screen. Entries made here in Safari won’t carry over to the installed app.</p>
+<main id="main"></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<nav aria-label="Screens">
+  <button type="button" data-tab="morning">Morning</button>
+  <button type="button" data-tab="evening">Evening</button>
+  <button type="button" data-tab="history">History</button>
+</nav>
+<script src="app.js"></script>
+</body>
+</html>
